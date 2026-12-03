@@ -2,8 +2,6 @@
 
 > Poly helped? [Give it a star on GitHub](https://github.com/vadimchernets/poly-a1-plugins) - one click, and more people find it. The plugins are open to everyone either way.
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23107737.svg)](https://doi.org/10.5281/zenodo.23107737)
-
 **Free: two AIs from different companies work together right on your phone. ChatGPT answers, Claude checks. No paid keys, no servers, no computer, nothing to pay.**
 
 Have ChatGPT and Claude? Start right away. Have one? It helps you install the other. Have neither? Gemini (Google) or Meta AI (WhatsApp, Facebook) helps you install both, free.
@@ -131,7 +129,7 @@ A plugin is released by tagging it: `git tag -a v<version>` and `git push origin
 repository, where `<version>` is the one in its `plugin.json`. Its `.github/workflows/release.yml`
 then builds `<plugin>-<version>.zip` (`scripts/release-zip.sh`: one top folder
 `<plugin>-<version>/`, committed files only, no tests) and publishes the release with the zip
-attached; Zenodo archives the release and mints its DOI.
+attached.
 
 `./sync.sh` then pins every entry of this catalogue to that release: it checks the working repository
 is clean, pushed and exactly at the tag, downloads the zip, checks its top folder and manifest, and
