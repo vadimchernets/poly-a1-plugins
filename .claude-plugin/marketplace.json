@@ -171,11 +171,11 @@
       "name": "billcall",
       "source": {
         "source": "archive",
-        "url": "https://github.com/vadimchernets/billcall/releases/download/v0.1.6/billcall-0.1.6.zip",
-        "sha256": "5b280edbc8dd95314863c2e6ba85aa51a2570eadfe23e5e28fd10fb6c0beb5cf"
+        "url": "https://github.com/vadimchernets/billcall/releases/download/v0.1.7/billcall-0.1.7.zip",
+        "sha256": "9f8ccdb41e415cf82dda9400eafadb0a05dee3d9a57f6501003db8c63795831e"
       },
       "description": "What AI costs a company, counted from one dated price table: the monthly bill of a mix of seats, API work and own machines with the price of one accepted task; the week's spend from Claude Code's logs, the Team spend report and OpenTelemetry, with idle seats; budget alarms at 50, 80 and 100 per cent; Team against Enterprise; contract rates as a modelPricing block for managed settings; an own GPU machine against renting. It counts and compares - it buys nothing and never asks for a card.",
-      "version": "0.1.6",
+      "version": "0.1.7",
       "author": {
         "name": "Vadym Chernets"
       },
@@ -192,19 +192,19 @@
       ],
       "category": "productivity",
       "metadata": {
-        "commit": "cb645cefb1757f336398ef647546431e1c953b48",
-        "tag": "v0.1.6"
+        "commit": "84238950d7062b2061d1100b783ff47c014ac897",
+        "tag": "v0.1.7"
       }
     },
     {
       "name": "gatecall",
       "source": {
         "source": "archive",
-        "url": "https://github.com/vadimchernets/gatecall/releases/download/v0.1.7/gatecall-0.1.7.zip",
-        "sha256": "955e484a8a9404da23813a37fb2dadcecce4e2e6e635aca2be282ec16a0d7189"
+        "url": "https://github.com/vadimchernets/gatecall/releases/download/v0.1.8/gatecall-0.1.8.zip",
+        "sha256": "6bbac957d8366f99c45b24bdf0ae78790e3c03ea2acdae544ed10a2f5e78b402"
       },
       "description": "What may leave the company, and where it may go. Its hooks stop a message, a command, a web request or a tool call that carries a key, a card number (Luhn-checked), an IBAN (mod-97), a national ID number with its check digit, or a list of people's addresses or phone numbers - with the reason in the person's language. Red folders are read only by a model on this computer; profiles for any company, the EU and US defence contractors (no DeepSeek); kimi only in a training folder, grok only on a cleaned copy, agy never with a permission for everything; a permissions.deny block with absolute //paths; a journal that keeps kinds and fingerprints, never the values.",
-      "version": "0.1.7",
+      "version": "0.1.8",
       "author": {
         "name": "Vadym Chernets"
       },
@@ -220,19 +220,19 @@
       ],
       "category": "productivity",
       "metadata": {
-        "commit": "406d0f531a057e73840a0e521059941887baeec9",
-        "tag": "v0.1.7"
+        "commit": "654c54fbe5627853f684c62370369a54c28fbba2",
+        "tag": "v0.1.8"
       }
     },
     {
       "name": "firmcall",
       "source": {
         "source": "archive",
-        "url": "https://github.com/vadimchernets/firmcall/releases/download/v0.1.5/firmcall-0.1.5.zip",
-        "sha256": "f7e5a2a5618572439f3dea211317eeafbf761e77d3cb88011d55b675ae38f532"
+        "url": "https://github.com/vadimchernets/firmcall/releases/download/v0.1.6/firmcall-0.1.6.zip",
+        "sha256": "6bab3909b5297b89bfaaac0f9674b4a5e150419e6f2e276cc551f255308d5b17"
       },
       "description": "The plugin that writes a company's own plugin, and the administrator's path: an interview turns the company's frequent tasks into skills with examples and tests, a private catalogue and a zip for the organisation's plugin library (Cowork and chat); the rules file for every computer (managed-settings.d, managed-mcp.json, the company policy file), the same rules for the claude.ai console, a Jamf configuration profile and an Intune script that put them on many laptops, row-level security for a database the agent reads; a lint for the settings that silently switch the phone remote off, and a check of where a plugin works. It writes and checks; it buys nothing.",
-      "version": "0.1.5",
+      "version": "0.1.6",
       "author": {
         "name": "Vadym Chernets"
       },
@@ -249,19 +249,19 @@
       ],
       "category": "productivity",
       "metadata": {
-        "commit": "6def47cd78094ee251c959d156a1668872297494",
-        "tag": "v0.1.5"
+        "commit": "6fff9db4e24c0f47c1d99b37e78aa23f8dc2068f",
+        "tag": "v0.1.6"
       }
     },
     {
       "name": "routecall",
       "source": {
         "source": "archive",
-        "url": "https://github.com/vadimchernets/routecall/releases/download/v0.1.5/routecall-0.1.5.zip",
-        "sha256": "b246a4f5f1b35b4214cc92a596b80de3d56a8fd84f1f518566e9228438f8beda"
+        "url": "https://github.com/vadimchernets/routecall/releases/download/v0.1.6/routecall-0.1.6.zip",
+        "sha256": "7c1b2054d6960f13c645581d4afee166d3565c8f4c67aeb3b67aac1618fa5e9c"
       },
       "description": "The strong model thinks, cheap and local models work - without losing the remote. The advisor, opusplan and Haiku subagents on the person's own seat; a separate cheap window per project for DeepSeek, Kimi, Qwen, GLM, MiniMax or MiMo (key from the system keychain, red folders denied or left out of a sparse worktree); a red window on a model on this computer; which local model fits the machine and how many people it holds; other vendors' agents for scripts only on API rows; a LiteLLM gateway for CI with a daily budget; a llama-swap server; and a doctor that says why Remote Control stopped. It buys nothing.",
-      "version": "0.1.5",
+      "version": "0.1.6",
       "author": {
         "name": "Vadym Chernets"
       },
@@ -281,19 +281,19 @@
       ],
       "category": "productivity",
       "metadata": {
-        "commit": "54e9bcf0f39f67612fa9209ff95ee76a62a82846",
-        "tag": "v0.1.5"
+        "commit": "b24225e278c758588b1eba248be3f63394f61e88",
+        "tag": "v0.1.6"
       }
     },
     {
       "name": "decidecall",
       "source": {
         "source": "archive",
-        "url": "https://github.com/vadimchernets/decidecall/releases/download/v0.1.6/decidecall-0.1.6.zip",
-        "sha256": "080a5c42529a36f86af787ec9b83b669c2bddaf19553b4db0e177cdc16771576"
+        "url": "https://github.com/vadimchernets/decidecall/releases/download/v0.1.7/decidecall-0.1.7.zip",
+        "sha256": "58ed3b27979c3cb2d850294568db63e43f674624c535a374514ebb01abb5534a"
       },
       "description": "A decision layer for a company: a repeated small decision (which team gets this message, approve or send back, is it urgent) walks cache, rules, a local model, a cheap cloud model, a strong model and a person, and stops at the first link sure enough (confidence 0.95 by default; two links that agree settle a less sure answer). A person's answer goes into the cache, so it is never asked twice; promote turns decisions the models kept agreeing on into cache entries and suggests rules; bench measures accuracy, what each link decided, how honest the confidences were and the price of one decision against sending everything to one model. Model links are programs the company installs (strands-decider, OpenJev, ollama, claude -p), checked against an output schema; the company policy keeps red data local, admits only zero-retention vendors when asked and stops paid links at the daily budget. It decides and counts - it buys nothing.",
-      "version": "0.1.6",
+      "version": "0.1.7",
       "author": {
         "name": "Vadym Chernets"
       },
@@ -310,19 +310,19 @@
       ],
       "category": "productivity",
       "metadata": {
-        "commit": "3812ec0a0ab485ece7d48652124e0f09f41eed86",
-        "tag": "v0.1.6"
+        "commit": "1f1ce6d654a631ca331654305debe21195864779",
+        "tag": "v0.1.7"
       }
     },
     {
       "name": "teamcall",
       "source": {
         "source": "archive",
-        "url": "https://github.com/vadimchernets/teamcall/releases/download/v0.1.6/teamcall-0.1.6.zip",
-        "sha256": "80c5800c08a6dbccb6edcc4697f8a08756a0396611db25692578ddb2c437aeaf"
+        "url": "https://github.com/vadimchernets/teamcall/releases/download/v0.1.7/teamcall-0.1.7.zip",
+        "sha256": "a14dc901e4be34487d089b4fcea1d0876a663b78be75e342c0f91941e5f7de7f"
       },
       "description": "Move a company's people from the chat window to a terminal agent in 30 days, and measure it: a pilot charter from 5 people to 30-50 with a one-page set-up for IT, a 20-minute fast path per person, a 5-hour champion path, the same task turned into one command (termboost), a transition journal, a report on six measurements (time, quality, coverage, repeatability, new capability, what a person checks) with the minutes of human help per first working result, a scale-or-stop page, and which seat already pays for which terminal agent. It counts and plans; it buys nothing.",
-      "version": "0.1.6",
+      "version": "0.1.7",
       "author": {
         "name": "Vadym Chernets"
       },
@@ -338,8 +338,8 @@
       ],
       "category": "productivity",
       "metadata": {
-        "commit": "d6e1f63a11f8059bb4c6155a34a8761a98fc80cc",
-        "tag": "v0.1.6"
+        "commit": "e5fd7ec10ec771d08901711c984b5b8e8dcdcbe2",
+        "tag": "v0.1.7"
       }
     }
   ]
