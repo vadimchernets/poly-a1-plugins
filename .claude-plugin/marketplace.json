@@ -12,11 +12,11 @@
       "name": "safecall",
       "source": {
         "source": "archive",
-        "url": "https://github.com/vadimchernets/safecall/releases/download/v0.1.16/safecall-0.1.16.zip",
-        "sha256": "e53743d54a51df11540992962d0bed4a6c35ee24896b625499948184f1099d07"
+        "url": "https://github.com/vadimchernets/safecall/releases/download/v0.1.17/safecall-0.1.17.zip",
+        "sha256": "cbb2deb77503c31e092ed9b58fe9f997dac761c46a91160e1c52aeb0636e85ab"
       },
       "description": "Nothing is written before a copy exists, nothing is read before you have seen the list, and no answer ends without saying what nobody checked. Plus three ready readings of a document: where the catch is, what the plan is missing, what here is fact.",
-      "version": "0.1.16",
+      "version": "0.1.17",
       "author": {
         "name": "Vadym Chernets"
       },
@@ -31,19 +31,19 @@
       ],
       "category": "productivity",
       "metadata": {
-        "commit": "12133bb112880bc6ada65e47bdb020746edd09ed",
-        "tag": "v0.1.16"
+        "commit": "ca3751055be4b4c7716f3a2fadfa86bf82422242",
+        "tag": "v0.1.17"
       }
     },
     {
       "name": "duocall",
       "source": {
         "source": "archive",
-        "url": "https://github.com/vadimchernets/duocall/releases/download/v0.2.2/duocall-0.2.2.zip",
-        "sha256": "e0614e30b79496956485fe52ff70ca869f7c952296e118d497e43f0c3db90119"
+        "url": "https://github.com/vadimchernets/duocall/releases/download/v0.2.3/duocall-0.2.3.zip",
+        "sha256": "03db4e7ecb37e2918054e1069d07acade8c34285b4f0dbff1da1f04aa696974f"
       },
       "description": "A second opinion from a DIFFERENT company's AI, and an honest account of where the two disagreed - because two AIs agreeing is not proof. Works through a free browser chat when no second program is installed.",
-      "version": "0.2.2",
+      "version": "0.2.3",
       "author": {
         "name": "Vadym Chernets"
       },
@@ -57,19 +57,19 @@
       ],
       "category": "productivity",
       "metadata": {
-        "commit": "ab41076012263b30c1e31228b74039c6732a2cd2",
-        "tag": "v0.2.2"
+        "commit": "fdde4c9206bf2be6349780c3ccfac1ea3a078488",
+        "tag": "v0.2.3"
       }
     },
     {
       "name": "pocketcall",
       "source": {
         "source": "archive",
-        "url": "https://github.com/vadimchernets/pocketcall/releases/download/v0.6.1/pocketcall-0.6.1.zip",
-        "sha256": "7aa189472c21712a0443111bfe1ac0ab660a8699adab5b6f153f0b072a5981e6"
+        "url": "https://github.com/vadimchernets/pocketcall/releases/download/v0.6.2/pocketcall-0.6.2.zip",
+        "sha256": "92199a3c997df165b0e139b2801d2135a17514aa8cd7da4a0691cf1d4ddda074"
       },
       "description": "Leave the computer working and take the phone, without finding out in town that it never started: the seven silent reasons an evening away fails, checked before you leave.",
-      "version": "0.6.1",
+      "version": "0.6.2",
       "author": {
         "name": "Vadym Chernets"
       },
@@ -83,19 +83,19 @@
       ],
       "category": "productivity",
       "metadata": {
-        "commit": "7d950af07febeb8a33672fe3d59453c3a2c7795a",
-        "tag": "v0.6.1"
+        "commit": "6de793ad7aec0ce67761ffddd0ff7a502472a950",
+        "tag": "v0.6.2"
       }
     },
     {
       "name": "chasecall",
       "source": {
         "source": "archive",
-        "url": "https://github.com/vadimchernets/chasecall/releases/download/v0.1.10/chasecall-0.1.10.zip",
-        "sha256": "c126161a072d0232394ef02a5bdbf68ad3fcad5114216e36607aaf6c75ae81a5"
+        "url": "https://github.com/vadimchernets/chasecall/releases/download/v0.1.11/chasecall-0.1.11.zip",
+        "sha256": "851a8e3cde762beab6843e56fd5ba17ea27ec140c717b1e040bd109622f763d7"
       },
       "description": "Hand Claude Code something nobody is answering - a refund, a booking, an unanswered request. It keeps the task between sessions, writes the next letter, counts the attempts, and tells you when the call is yours to make.",
-      "version": "0.1.10",
+      "version": "0.1.11",
       "author": {
         "name": "Vadym Chernets"
       },
@@ -109,19 +109,19 @@
       ],
       "category": "productivity",
       "metadata": {
-        "commit": "9ae7ceb72c7363cb221792ec11fe04abeb1863c7",
-        "tag": "v0.1.10"
+        "commit": "122427034974e7332ed17ee73bacd88d9c4abce6",
+        "tag": "v0.1.11"
       }
     },
     {
       "name": "nightcall",
       "source": {
         "source": "archive",
-        "url": "https://github.com/vadimchernets/nightcall/releases/download/v0.6.2/nightcall-0.6.2.zip",
-        "sha256": "4189cc1fa0336f4a22bb91e1a9978c50164e567fe20e5a10b72a88b243a77b8f"
+        "url": "https://github.com/vadimchernets/nightcall/releases/download/v0.6.3/nightcall-0.6.3.zip",
+        "sha256": "4aad4b4f22da3430bfa37e17057d0781229e1ed773a0950d768eecf2fad24d0e"
       },
       "description": "Leave Claude Code working through the night: the computer kept awake for 8 or 12 hours on Mac, Linux or Windows, a plan and a progress file, self-critique, other AIs from your own subscriptions (or free web chats) checked alive and replaced when they die, and a morning report of what was done.",
-      "version": "0.6.2",
+      "version": "0.6.3",
       "author": {
         "name": "Vadym Chernets"
       },
@@ -136,19 +136,19 @@
       ],
       "category": "productivity",
       "metadata": {
-        "commit": "40c0d61e3172b4323c32e4d46212569444a89ca8",
-        "tag": "v0.6.2"
+        "commit": "bf0077acfdb7ddc21259b8f00089e94b2b48e143",
+        "tag": "v0.6.3"
       }
     },
     {
       "name": "mailcall",
       "source": {
         "source": "archive",
-        "url": "https://github.com/vadimchernets/mailcall/releases/download/v0.2.2/mailcall-0.2.2.zip",
-        "sha256": "10c68a0e36537e3b92c849ae3c5280b206b5c4cf4f2808f867dc62df447dcd8c"
+        "url": "https://github.com/vadimchernets/mailcall/releases/download/v0.2.3/mailcall-0.2.3.zip",
+        "sha256": "dc9a94215373c10aa1159dde21f6845cddb000767e1f687fa80b369347dd818f"
       },
       "description": "An agent that reads your mailbox: a morning summary of what matters and who waits for your answer, and your Google Alerts and newsletters boiled down by the words you watch. Gmail connector of your Claude subscription, or read-only IMAP with an app password kept in the system keychain. Drafts only - nothing is sent without your yes.",
-      "version": "0.2.2",
+      "version": "0.2.3",
       "author": {
         "name": "Vadym Chernets"
       },
@@ -163,19 +163,19 @@
       ],
       "category": "productivity",
       "metadata": {
-        "commit": "8fd1911276aa427ec5ad139d0e984a4710220771",
-        "tag": "v0.2.2"
+        "commit": "a2a3278a140ff29dec0af7e2d730267411fb6fcd",
+        "tag": "v0.2.3"
       }
     },
     {
       "name": "billcall",
       "source": {
         "source": "archive",
-        "url": "https://github.com/vadimchernets/billcall/releases/download/v0.1.7/billcall-0.1.7.zip",
-        "sha256": "9f8ccdb41e415cf82dda9400eafadb0a05dee3d9a57f6501003db8c63795831e"
+        "url": "https://github.com/vadimchernets/billcall/releases/download/v0.1.8/billcall-0.1.8.zip",
+        "sha256": "454792618f1c509693d04b6831b850badc83b544f52d63cc1021b4cc41e9e4cf"
       },
       "description": "What AI costs a company, counted from one dated price table: the monthly bill of a mix of seats, API work and own machines with the price of one accepted task; the week's spend from Claude Code's logs, the Team spend report and OpenTelemetry, with idle seats; budget alarms at 50, 80 and 100 per cent; Team against Enterprise; contract rates as a modelPricing block for managed settings; an own GPU machine against renting. It counts and compares - it buys nothing and never asks for a card.",
-      "version": "0.1.7",
+      "version": "0.1.8",
       "author": {
         "name": "Vadym Chernets"
       },
@@ -192,19 +192,19 @@
       ],
       "category": "productivity",
       "metadata": {
-        "commit": "84238950d7062b2061d1100b783ff47c014ac897",
-        "tag": "v0.1.7"
+        "commit": "6eba559eb2a394e13e744bcbd78f57950ed06e72",
+        "tag": "v0.1.8"
       }
     },
     {
       "name": "gatecall",
       "source": {
         "source": "archive",
-        "url": "https://github.com/vadimchernets/gatecall/releases/download/v0.1.8/gatecall-0.1.8.zip",
-        "sha256": "6bbac957d8366f99c45b24bdf0ae78790e3c03ea2acdae544ed10a2f5e78b402"
+        "url": "https://github.com/vadimchernets/gatecall/releases/download/v0.1.9/gatecall-0.1.9.zip",
+        "sha256": "820fa423cec7d28818a47e783c03fc4ac4cf921ae1346e75a2e3503a4db1fe4f"
       },
       "description": "What may leave the company, and where it may go. Its hooks stop a message, a command, a web request or a tool call that carries a key, a card number (Luhn-checked), an IBAN (mod-97), a national ID number with its check digit, or a list of people's addresses or phone numbers - with the reason in the person's language. Red folders are read only by a model on this computer; profiles for any company, the EU and US defence contractors (no DeepSeek); kimi only in a training folder, grok only on a cleaned copy, agy never with a permission for everything; a permissions.deny block with absolute //paths; a journal that keeps kinds and fingerprints, never the values.",
-      "version": "0.1.8",
+      "version": "0.1.9",
       "author": {
         "name": "Vadym Chernets"
       },
@@ -220,19 +220,19 @@
       ],
       "category": "productivity",
       "metadata": {
-        "commit": "654c54fbe5627853f684c62370369a54c28fbba2",
-        "tag": "v0.1.8"
+        "commit": "592dce242d08079a27d17fb49cf9da3362542fb1",
+        "tag": "v0.1.9"
       }
     },
     {
       "name": "firmcall",
       "source": {
         "source": "archive",
-        "url": "https://github.com/vadimchernets/firmcall/releases/download/v0.1.6/firmcall-0.1.6.zip",
-        "sha256": "6bab3909b5297b89bfaaac0f9674b4a5e150419e6f2e276cc551f255308d5b17"
+        "url": "https://github.com/vadimchernets/firmcall/releases/download/v0.1.7/firmcall-0.1.7.zip",
+        "sha256": "449a3475c12ec1b674e18524211ef0c1e44ced9e2452bb2286779c8d959bb025"
       },
       "description": "The plugin that writes a company's own plugin, and the administrator's path: an interview turns the company's frequent tasks into skills with examples and tests, a private catalogue and a zip for the organisation's plugin library (Cowork and chat); the rules file for every computer (managed-settings.d, managed-mcp.json, the company policy file), the same rules for the claude.ai console, a Jamf configuration profile and an Intune script that put them on many laptops, row-level security for a database the agent reads; a lint for the settings that silently switch the phone remote off, and a check of where a plugin works. It writes and checks; it buys nothing.",
-      "version": "0.1.6",
+      "version": "0.1.7",
       "author": {
         "name": "Vadym Chernets"
       },
@@ -249,19 +249,19 @@
       ],
       "category": "productivity",
       "metadata": {
-        "commit": "6fff9db4e24c0f47c1d99b37e78aa23f8dc2068f",
-        "tag": "v0.1.6"
+        "commit": "a153e4841d1ba7e5982dc69142beee6849896b12",
+        "tag": "v0.1.7"
       }
     },
     {
       "name": "routecall",
       "source": {
         "source": "archive",
-        "url": "https://github.com/vadimchernets/routecall/releases/download/v0.1.6/routecall-0.1.6.zip",
-        "sha256": "7c1b2054d6960f13c645581d4afee166d3565c8f4c67aeb3b67aac1618fa5e9c"
+        "url": "https://github.com/vadimchernets/routecall/releases/download/v0.1.7/routecall-0.1.7.zip",
+        "sha256": "6a4270ffcd1f1b80c26392d2f53c89545aad2a26442073f0472efa145c38de2b"
       },
       "description": "The strong model thinks, cheap and local models work - without losing the remote. The advisor, opusplan and Haiku subagents on the person's own seat; a separate cheap window per project for DeepSeek, Kimi, Qwen, GLM, MiniMax or MiMo (key from the system keychain, red folders denied or left out of a sparse worktree); a red window on a model on this computer; which local model fits the machine and how many people it holds; other vendors' agents for scripts only on API rows; a LiteLLM gateway for CI with a daily budget; a llama-swap server; and a doctor that says why Remote Control stopped. It buys nothing.",
-      "version": "0.1.6",
+      "version": "0.1.7",
       "author": {
         "name": "Vadym Chernets"
       },
@@ -281,19 +281,19 @@
       ],
       "category": "productivity",
       "metadata": {
-        "commit": "b24225e278c758588b1eba248be3f63394f61e88",
-        "tag": "v0.1.6"
+        "commit": "929be97602b3ee3be3212b2fd9138f64589f48f4",
+        "tag": "v0.1.7"
       }
     },
     {
       "name": "decidecall",
       "source": {
         "source": "archive",
-        "url": "https://github.com/vadimchernets/decidecall/releases/download/v0.1.7/decidecall-0.1.7.zip",
-        "sha256": "58ed3b27979c3cb2d850294568db63e43f674624c535a374514ebb01abb5534a"
+        "url": "https://github.com/vadimchernets/decidecall/releases/download/v0.1.8/decidecall-0.1.8.zip",
+        "sha256": "bbe6b4c47a353502754f92cc8b031ed512caf02b8b46e2539aec50c5f05c0030"
       },
       "description": "A decision layer for a company: a repeated small decision (which team gets this message, approve or send back, is it urgent) walks cache, rules, a local model, a cheap cloud model, a strong model and a person, and stops at the first link sure enough (confidence 0.95 by default; two links that agree settle a less sure answer). A person's answer goes into the cache, so it is never asked twice; promote turns decisions the models kept agreeing on into cache entries and suggests rules; bench measures accuracy, what each link decided, how honest the confidences were and the price of one decision against sending everything to one model. Model links are programs the company installs (strands-decider, OpenJev, ollama, claude -p), checked against an output schema; the company policy keeps red data local, admits only zero-retention vendors when asked and stops paid links at the daily budget. It decides and counts - it buys nothing.",
-      "version": "0.1.7",
+      "version": "0.1.8",
       "author": {
         "name": "Vadym Chernets"
       },
@@ -310,19 +310,19 @@
       ],
       "category": "productivity",
       "metadata": {
-        "commit": "1f1ce6d654a631ca331654305debe21195864779",
-        "tag": "v0.1.7"
+        "commit": "542ee4881fb459a3f1975643e23b16a0e57537bf",
+        "tag": "v0.1.8"
       }
     },
     {
       "name": "teamcall",
       "source": {
         "source": "archive",
-        "url": "https://github.com/vadimchernets/teamcall/releases/download/v0.1.7/teamcall-0.1.7.zip",
-        "sha256": "a14dc901e4be34487d089b4fcea1d0876a663b78be75e342c0f91941e5f7de7f"
+        "url": "https://github.com/vadimchernets/teamcall/releases/download/v0.1.8/teamcall-0.1.8.zip",
+        "sha256": "8e4da2990d57a15e04236c4115243242a761874bfdc81970ed417579c6f5d016"
       },
       "description": "Move a company's people from the chat window to a terminal agent in 30 days, and measure it: a pilot charter from 5 people to 30-50 with a one-page set-up for IT, a 20-minute fast path per person, a 5-hour champion path, the same task turned into one command (termboost), a transition journal, a report on six measurements (time, quality, coverage, repeatability, new capability, what a person checks) with the minutes of human help per first working result, a scale-or-stop page, and which seat already pays for which terminal agent. It counts and plans; it buys nothing.",
-      "version": "0.1.7",
+      "version": "0.1.8",
       "author": {
         "name": "Vadym Chernets"
       },
@@ -338,8 +338,8 @@
       ],
       "category": "productivity",
       "metadata": {
-        "commit": "e5fd7ec10ec771d08901711c984b5b8e8dcdcbe2",
-        "tag": "v0.1.7"
+        "commit": "ccaef68a63d26c8c6cfe5e334325d7496b1e31e4",
+        "tag": "v0.1.8"
       }
     }
   ]
