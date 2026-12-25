@@ -25,7 +25,7 @@ Add the catalogue by its link - one file, no git and no GitHub account needed - 
 later reach you from the same place:
 
 ```
-/plugin marketplace add https://github.com/vadimchernets/poly-a1-plugins/releases/latest/download/marketplace.json
+/plugin marketplace add https://raw.githubusercontent.com/vadimchernets/poly-a1-plugins/main/.claude-plugin/marketplace.json
 /plugin install safecall@poly-a1
 /plugin install duocall@poly-a1
 /plugin install pocketcall@poly-a1
